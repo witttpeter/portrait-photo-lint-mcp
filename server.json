@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.witttpeter/portrait-photo-lint-mcp",
+  "title": "Portrait Photo Lint MCP",
+  "description": "Local MCP server for portrait photo linting, 2D facial proportion math, and progress comparison.",
+  "version": "0.1.1",
+  "websiteUrl": "https://looksmaxscale.com/",
+  "icons": [
+    {
+      "src": "https://looksmaxscale.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/witttpeter/portrait-photo-lint-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "portrait-photo-lint-mcp",
+      "version": "0.1.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

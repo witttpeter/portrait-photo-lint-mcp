@@ -83,7 +83,7 @@ def _rotate_landmarks(
 
 
 def test_version_exported() -> None:
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
 
 
 def test_inspect_png_header_and_lint(tmp_path: Path) -> None:

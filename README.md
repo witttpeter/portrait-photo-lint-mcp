@@ -1,5 +1,7 @@
 # portrait-photo-lint-mcp
 
+<!-- mcp-name: io.github.witttpeter/portrait-photo-lint-mcp -->
+
 [![portrait-photo-lint-mcp MCP server](https://glama.ai/mcp/servers/witttpeter/portrait-photo-lint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/witttpeter/portrait-photo-lint-mcp)
 
 Local, zero-network, zero-API-key MCP stdio server for portrait photo capture linting, deterministic 2D facial proportion geometry, and progress-photo comparability checks.
