@@ -1,8 +1,14 @@
 # portrait-photo-lint-mcp
 
+[![portrait-photo-lint-mcp MCP server](https://glama.ai/mcp/servers/witttpeter/portrait-photo-lint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/witttpeter/portrait-photo-lint-mcp)
+
 Local, zero-network, zero-API-key MCP stdio server for portrait photo capture linting, deterministic 2D facial proportion geometry, and progress-photo comparability checks.
 
 Runs purely on Python's standard library plus `mcp`, with no native image-processing dependencies and no outbound network requests.
+
+## Glama MCP Listing
+
+You can inspect tool schemas, quality ratings, and try `portrait-photo-lint-mcp` via the [Glama MCP server listing](https://glama.ai/mcp/servers/witttpeter/portrait-photo-lint-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector) before installing locally.
 
 ## Included Tools
 
