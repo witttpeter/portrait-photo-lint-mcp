@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portrait-photo-lint": {
+      "command": "uvx",
+      "args": ["portrait-photo-lint-mcp"]
+    }
+  }
+}
