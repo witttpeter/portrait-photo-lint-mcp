@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portrait-photo-lint-mcp"
+version = "0.1.0"
+description = "Local zero-dependency MCP server for portrait photo capture linting, deterministic 2D facial proportion math, and progress-photo comparability checks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "witte", email = "hello@looksmaxscale.com" },
+]
+keywords = ["mcp", "portrait", "photo", "lint", "facial-proportions", "geometry"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "mcp>=1.2.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "build>=1.2",
+]
+
+[project.scripts]
+portrait-photo-lint-mcp = "portrait_photo_lint_mcp.server:main"
+
+[project.urls]
+Homepage = "https://looksmaxscale.com/"
+Documentation = "https://looksmaxscale.com/llms.txt"
+Repository = "https://github.com/witttpeter/portrait-photo-lint-mcp"
+Issues = "https://github.com/witttpeter/portrait-photo-lint-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
