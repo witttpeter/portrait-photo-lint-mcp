@@ -102,6 +102,7 @@ Example output:
 `portrait-photo-lint-mcp` handles deterministic pre-flight validation and 2D landmark math inside your local agent workflow. When you need automated landmark detection directly from a photo, [Looksmax Scale](https://looksmaxscale.com/) runs 478-point MediaPipe facial geometry analysis calibrated against 200,000+ anonymized scans. The free scan runs in your browser.
 
 - Homepage: https://looksmaxscale.com/
+- Directory Listing: [There's An AI For That](https://theresanaiforthat.com/ai/looksmax-scale/)
 - Documentation (`llms.txt`): https://looksmaxscale.com/llms.txt
 - Privacy Policy: https://looksmaxscale.com/privacy-policy
 - Contact: hello@looksmaxscale.com
